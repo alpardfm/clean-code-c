@@ -1,0 +1,13 @@
+# Build
+bin/
+*.o
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
